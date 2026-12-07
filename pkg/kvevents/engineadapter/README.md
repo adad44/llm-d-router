@@ -28,6 +28,9 @@ replica of a model server can run with the same arguments.
 
 ## Adding an engine
 
+An engine or sidecar can also [publish the vLLM wire format](vllm-publisher.md)
+and use the existing vLLM adapter.
+
 vLLM and SGLang register their adapters in this package. An engine with its own
 event format registers its adapter from an `init` function in its own package:
 
